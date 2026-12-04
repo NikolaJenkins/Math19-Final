@@ -1,0 +1,4 @@
+# This file records the segment order used by Manim.
+file 'file:/home/njoy/Github/Math19-Final/manimations/my-project/media/videos/main/480p15/partial_movie_files/SquareToCircle/a4e7e6f76bf75cff26c99eb4a8800a6cc89673ef35a7aee8594d1eacee782a6e.mp4'
+file 'file:/home/njoy/Github/Math19-Final/manimations/my-project/media/videos/main/480p15/partial_movie_files/SquareToCircle/0306edfbe9d8eb0d02ecb79e63df50143e1b3cc65b5e72d9e61ba0b2110c7dea.mp4'
+file 'file:/home/njoy/Github/Math19-Final/manimations/my-project/media/videos/main/480p15/partial_movie_files/SquareToCircle/857cca849e3126985fab9242927864d70a45fc81518f54b555bbe25892ed8181.mp4'

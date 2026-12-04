@@ -1,0 +1,3 @@
+# This file records the segment order used by Manim.
+file 'file:/home/njoy/Github/Math19-Final/manimations/my-project/media/videos/main/480p15/partial_movie_files/DifferentRotations/62d0d718203750c9dc4f457858403249c789f174a68a050cf7d91a41766242ac.mp4'
+file 'file:/home/njoy/Github/Math19-Final/manimations/my-project/media/videos/main/480p15/partial_movie_files/DifferentRotations/69d374dec46f87ac18f59b868192e1d4a9a7532054ba7de0563a013f5ee7be6d.mp4'

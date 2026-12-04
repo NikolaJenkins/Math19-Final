@@ -1,0 +1,2 @@
+# This file records the segment order used by Manim.
+file 'file:/home/njoy/Github/Math19-Final/manimations/my-project/media/videos/main/480p15/partial_movie_files/SquareAndCircle/7c1e9dd0afd10aab7943f489d1dd884b5a500a28b86bd3f595acf1411d97edb6.mp4'
